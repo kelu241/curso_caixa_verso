@@ -1,0 +1,32 @@
+# Java build output
+**/target/
+
+# IDE files
+*.iml
+.idea/
+*.classpath
+*.project
+*.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Data/output files
+/data/inbox/offset.txt
+/data/out/stats.json
+
+# Maven wrapper
+.mvn/
+mvnw
+mvnw.cmd
+
+# Others
+*.class
+
+# Nginx temp files
+nginx/*.pid
+nginx/*.sock

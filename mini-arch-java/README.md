@@ -9,6 +9,7 @@ Persistência local (simulando volume):
 - data/inbox/events.ndjson
 - data/inbox/offset.txt
 - data/out/stats.json
+-a
 
 ## Rodar (3 terminais)
 ### 1) API
