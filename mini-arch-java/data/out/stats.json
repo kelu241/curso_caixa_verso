@@ -1,9 +1,8 @@
 {
-    "total": 5,
-    "byType": {
-      "click": 3,
-      "signup": 2
-    },
-    "lastUpdated": "2026-02-04T12:34:56Z"
+  "lastUpdated" : "2026-02-05T01:42:22.049441425Z",
+  "total" : 7,
+  "byType" : {
+    "click" : 4,
+    "signup" : 3
   }
-  
+}

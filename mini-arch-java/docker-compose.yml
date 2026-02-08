@@ -1,0 +1,43 @@
+services:
+   
+    java_api:
+        container_name: java_api
+        ports:
+            - "3000:3000"
+        build:    
+            context: ./api/
+            dockerfile: Dockerfile
+        volumes:
+            - ./data:/data
+        networks:
+            - mini-arch-network
+    worker:
+        container_name: worker
+        ports:
+            - "3001:3001"
+        build:    
+            context: ./worker/
+            dockerfile: Dockerfile
+        volumes:
+            - ./data:/data
+        networks:
+            - mini-arch-network
+        depends_on:
+            - java_api  
+    nginx:
+        container_name: nginx
+        build: 
+            context: .
+            dockerfile: nginx/Dockerfile   
+        ports:
+            - "8080:8080"   
+        networks:
+            - mini-arch-network
+        depends_on:
+            - java_api
+networks:
+    mini-arch-network:    
+
+
+
+        
